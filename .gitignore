@@ -1,0 +1,37 @@
+# macOS / local files
+.DS_Store
+
+# Codex / local app config
+.codex/
+
+# Secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Runtime/private learning artifacts
+06_training_ground/current/*
+!06_training_ground/current/README.md
+
+# Optional private state folders for users who keep a public template checkout
+01_memory/private/
+02_roadmap/private/
+06_training_ground/private/
+07_reviews/private/
+08_thinking/private/
+*.private.md
+*.local.md
+
+# Personal notes and reviews generated during use
+07_reviews/assignment_reviews/assignment_*_review_*.md
+08_thinking/learning_journal/lesson_*_notes.md
+
+# Temporary files
+tmp/
+temp/
+*.log
+
+# Python caches
+__pycache__/
+*.pyc
