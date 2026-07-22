@@ -1,5 +1,11 @@
 # API / Tool Use / 外部系统连接
 
+## 课程契约
+
+- Syllabus 对应：API / Tool Use / 外部系统连接。
+- 当前已有入门课程；后续继续补真实 API、认证、timeout、retry、幂等、版本、MCP 和权限实现。
+- 代码练习遵守 AI 陪练协议，主要证据是实际调用、失败处理、日志和人工确认。
+
 ## 1. 全局位置
 
 本模块属于 AI L6 Learning OS 的 12 个能力域之一。

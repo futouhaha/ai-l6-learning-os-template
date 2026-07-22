@@ -23,6 +23,10 @@ Codex 不应要求用户使用 `/new` 作为学习系统命令。
 - `02_roadmap/ROADMAP.md`
 - `02_roadmap/COMPETENCY_MATRIX.md`
 - `02_roadmap/ASSESSMENT_MODEL.md`
+- `02_roadmap/ENTERPRISE_DELIVERY_MATURITY.md`
+- `02_roadmap/QUALITY_ATTRIBUTE_MATRIX.md`
+- `02_roadmap/PROJECT_QUALITY_LADDER.md`
+- `03_curriculum/CURRICULUM_SYLLABUS.md`
 - 最近相关 `07_reviews/`
 - `01_memory/candidate_updates.md`
 - `06_training_ground/current/README.md`
@@ -37,3 +41,4 @@ Codex 不应要求用户使用 `/new` 作为学习系统命令。
 - 最近证据和薄弱点。
 - 是否有待确认的候选更新。
 - 当前训练场状态：是否有未收口任务、是否需要归档/清理确认。
+- 当前模块备课状态、目标质量阶梯、相关质量属性与项目成熟度。

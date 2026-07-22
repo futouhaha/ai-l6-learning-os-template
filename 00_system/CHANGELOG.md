@@ -1,5 +1,16 @@
 # CHANGELOG｜系统迭代记录
 
+## 2026-07-22｜企业级能力与 AI 陪练教学升级
+
+- 将通用目标扩展为 AI Product Engineer / AI Solution Architect / AI System Architect。
+- 补强 12 个能力域中的软件工程、可靠性、安全、成本和企业交付。
+- 新增个人能力、项目交付成熟度和质量属性三类独立评估对象。
+- 新增完整 Curriculum Syllabus、项目质量阶梯和三个递进项目原型。
+- 新增 AI 陪练式编码协议，允许 AI 协作并强调运行、修改、验证、诊断和审查。
+- 升级学习、上下文加载、作业、评审、路线和作品晋级协议。
+- 新增 Spec、ADR、NFR、API、数据、测试、安全、部署、Runbook 和事故复盘模板。
+- 保留 onboarding 和公开模板/私人学习状态的隔离规则。
+
 ## 2026-05-17｜v1.3 初始化
 
 - 建立 AI L6 Learning OS 文件结构。

@@ -7,7 +7,9 @@
 ## 长期目标
 
 - 待填写：你希望通过 AI L6 Learning OS 达成什么长期目标？
-- 默认方向：成长为具备 AI 系统架构能力的 AI Builder / AI System Architect。
+- 默认方向：成长为能够完成业务诊断、Spec、架构、AI 辅助实现和企业交付的 AI Product Engineer / AI Solution Architect / AI System Architect。
+- 待确认：现阶段需要亲自承担多少工程实现，未来希望偏独立 Builder、技术负责人还是架构顾问？
+- 待确认：是否采用 AI-assisted / Spec-driven Coding，以及希望达到怎样的代码理解、修改、测试和诊断能力？
 
 ## 当前基础
 

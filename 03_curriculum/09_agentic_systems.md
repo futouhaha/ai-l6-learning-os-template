@@ -1,5 +1,12 @@
 # Agentic System / 多 Agent / Human-in-the-loop
 
+## 课程契约
+
+- Syllabus 对应：Agentic System。
+- 进入前检查：目标、工具、记忆、预算、停止条件、人类介入、多 Agent 边界和受控演进。
+- 主要证据：Agent Spec、越权/死循环测试、预算与停止证据、审计记录。
+- 详细课程按 `CURRICULUM_SYLLABUS.md` 在进入本模块前细化。
+
 ## 1. 全局位置
 
 本模块属于 AI L6 Learning OS 的 12 个能力域之一。学习目的不是背名词，而是理解它在真实 AI 系统中的作用，并训练可迁移的系统构建能力。

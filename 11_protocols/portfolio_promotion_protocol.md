@@ -1,5 +1,11 @@
 # portfolio_promotion_protocol｜作品晋级协议
 
+## 必须读取
+
+- `02_roadmap/ENTERPRISE_DELIVERY_MATURITY.md`
+- `02_roadmap/QUALITY_ATTRIBUTE_MATRIX.md`
+- 相关作业、项目提交和评审文件。
+
 ## 判断标准
 
 满足 5 条中的至少 4 条才建议进入作品集候选：
@@ -10,12 +16,19 @@
 - 可运行或可演示。
 - 有可迁移价值。
 
+建议进入 `candidate_projects` 前，还应说明：
+
+- 当前实际 D 等级。
+- 哪些代码和内容是真实实现，哪些仍是 mock。
+- 是否有运行、测试、失败处理和文档证据。
+- 用户能否解释关键架构，而不只是 AI 已生成。
+
 ## 分层判断
 
 - 普通作业：只作为训练证据。
 - candidate_projects：有作品潜力，但还需要打磨。
 - case_studies：适合写成案例研究，说明问题、设计和结果。
-- published_projects：可对外展示，必须用户确认。
+- published_projects：可对外展示，必须用户确认；通常应具备真实运行、架构说明、测试或 Eval、失败边界和可验证结果。
 
 ## 输出格式
 
@@ -31,6 +44,8 @@
 ### 不足的条件
 
 ### 需要补充的材料
+
+### 当前交付成熟度与质量证据
 
 ### 是否需要用户确认
 ```

@@ -1,5 +1,12 @@
 # Prompt / Model / Structured Output
 
+## 课程契约
+
+- Syllabus 对应：Model / Prompt / Structured Output。
+- 进入前检查：模型能力边界、Schema、路由、fallback、版本、回归、延迟和成本。
+- 主要证据：Model/Prompt Spec、结构化输出、模型比较和回归结果。
+- 详细课程按 `CURRICULUM_SYLLABUS.md` 在进入本模块前细化。
+
 ## 1. 全局位置
 
 本模块属于 AI L6 Learning OS 的 12 个能力域之一。学习目的不是背名词，而是理解它在真实 AI 系统中的作用，并训练可迁移的系统构建能力。

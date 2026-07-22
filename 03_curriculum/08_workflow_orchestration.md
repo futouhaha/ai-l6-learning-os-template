@@ -1,5 +1,12 @@
 # Workflow Orchestration / 任务编排
 
+## 课程契约
+
+- Syllabus 对应：Workflow Orchestration。
+- 进入前检查：状态机、异步、timeout、retry、幂等、补偿、回滚、恢复和 HITL。
+- 主要证据：状态图、可运行工作流、失败注入和恢复记录。
+- 详细课程按 `CURRICULUM_SYLLABUS.md` 在进入本模块前细化。
+
 ## 1. 全局位置
 
 本模块属于 AI L6 Learning OS 的 12 个能力域之一。学习目的不是背名词，而是理解它在真实 AI 系统中的作用，并训练可迁移的系统构建能力。

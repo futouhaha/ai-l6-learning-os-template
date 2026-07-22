@@ -1,5 +1,13 @@
 # 工程基础与软件系统常识
 
+## 课程契约
+
+- Syllabus 对应：计算机与软件工程基础。
+- 默认遵守 `11_protocols/ai_assisted_coding_learning_protocol.md`，允许全程使用 AI。
+- 训练顺序：看懂、运行、填空、修改、组装、Spec-driven Coding、诊断。
+- 主要证据：可运行项目、受控修改、测试、错误诊断和 AI 代码审查。
+- 详细课程按 `CURRICULUM_SYLLABUS.md` 在进入本模块前细化。
+
 ## 1. 全局位置
 
 本模块属于 AI L6 Learning OS 的 12 个能力域之一。学习目的不是背名词，而是理解它在真实 AI 系统中的作用，并训练可迁移的系统构建能力。
